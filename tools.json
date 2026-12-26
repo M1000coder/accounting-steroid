@@ -1,0 +1,102 @@
+[
+  {
+    "name": "VAT amount",
+    "kind": "percentOf",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Price including VAT",
+    "kind": "vat",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Price excluding VAT",
+    "kind": "ratio",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Gross margin",
+    "kind": "margin",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Margin percent",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Markup price",
+    "kind": "markup",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Discount price",
+    "kind": "discount",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Break-even units",
+    "kind": "breakEven",
+    "unit": "units"
+  },
+  {
+    "name": "Depreciation per year",
+    "kind": "ratio",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Loan monthly payment",
+    "kind": "payment",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Simple interest",
+    "kind": "interest",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Payroll cost",
+    "kind": "markup",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Invoice total",
+    "kind": "quote",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Late payment interest",
+    "kind": "interest",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Cash runway",
+    "kind": "ratio",
+    "unit": "months"
+  },
+  {
+    "name": "Burn rate",
+    "kind": "rate",
+    "unit": "\u20ac/month"
+  },
+  {
+    "name": "Tax reserve",
+    "kind": "percentOf",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Profit after costs",
+    "kind": "margin",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Revenue growth",
+    "kind": "percentChange",
+    "unit": "%"
+  },
+  {
+    "name": "Cost per sale",
+    "kind": "ratio",
+    "unit": "\u20ac"
+  }
+]
